@@ -1,0 +1,2 @@
+Im Rahmen der Besprechung zum Projekt "Suppoyo" ist folgende User Story Map entstanden. Die soll auch hier als Hilfe dienen:
+![User Story Map Suppoyo](https://gitlab.com/suppoyo/documentation/-/wikis/uploads/8eb1fe723eb996b384a3a25d73963bf1/suppoyo_user_map.png)
